@@ -1,0 +1,21 @@
+# Environments
+env*/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Data
+data/
+*.db
+*.sqlite3
+
+# Logs
+*.log
+debug.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
